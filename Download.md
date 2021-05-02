@@ -2,7 +2,7 @@
 
 If you have cargo installed in your system, you can use cargo to install dantalian.
 
-```shell
+```bash
 cargo install dantalian
 ```
 
@@ -10,9 +10,8 @@ cargo install dantalian
 
 Dantalian is available in [AUR](https://aur.archlinux.org/packages/dantalian-rs/).
 
-```shell
+```bash
 " use any aur helper you like
-" for example paru
 paru -S dantalian-rs
 ```
 # Other
