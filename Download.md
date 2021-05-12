@@ -14,6 +14,17 @@ Dantalian is available in [AUR](https://aur.archlinux.org/packages/dantalian-rs/
 " use any aur helper you like
 paru -S dantalian-rs
 ```
+
+# Homebrew
+
+See <https://github.com/laxect/homebrew-patpat>.
+
+**This repo has not been tested. Use at your own risk.**
+
+```bash
+brew install laxect/patpat/dantalian
+```
+
 # Other
 
 You can also use the pre-builted binary. Check the [release page](https://github.com/nanozuki/dantalian/releases).
