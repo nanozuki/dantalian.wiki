@@ -1,4 +1,4 @@
-# use Cargo
+# Use cargo
 
 If you have cargo installed in your system, you can use cargo to install dantalian.
 
@@ -6,7 +6,7 @@ If you have cargo installed in your system, you can use cargo to install dantali
 cargo install dantalian
 ```
 
-# Arch
+# Arch Linux
 
 Dantalian is available in [AUR](https://aur.archlinux.org/packages/dantalian-rs/).
 
