@@ -15,6 +15,14 @@ Dantalian is available in [AUR](https://aur.archlinux.org/packages/dantalian-rs/
 paru -S dantalian-rs
 ```
 
+# Nix OS (With flake support)
+
+This repo provides a flake, and can be consumed as follows:
+
+```bash
+nix profile install "github:nanozuki/dantalian" 
+```
+
 # Other
 
 You can also use the pre-builted binary. Check the [release page](https://github.com/nanozuki/dantalian/releases).
